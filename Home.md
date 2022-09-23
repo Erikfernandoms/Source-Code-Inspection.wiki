@@ -70,21 +70,21 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 ### Protótipos
 
 #### Tela principal
-![](https://github.com/henriquevital00/Ticket-Machine/blob/docs/img/gui.PNG)
+![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/imgs/tela_inicial.PNG)
 
 # Projeto Orientado a Objetos
 
 ## Diagrama de Classes Principal
-![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/class_diagram.PNG)
+![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/class.PNG)
 
 ## Diagrama de Classes de interação
-![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/class_interact.PNG)
+![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/class_it.PNG)
 
 ## Diagrama de Sequência – Inserir dinheiro
-![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/seq_inserir_dinheiro.PNG)
+![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/class_d.PNG)
 
 ## Diagrama de Sequência – Solicitar bilhete
-![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/seq_solicitar_bilhete.PNG)
+![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/class_b.PNG)
 
 ## Diagrama de Sequência – Solicitar troco
-![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/seq_solicitar_troco.PNG)
+![](https://github.com/Erikfernandoms/Source-Code-Inspection/doc/img/class_e.PNG)
